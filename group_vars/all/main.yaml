@@ -23,7 +23,7 @@ user_host: user.backend-alb-{{ env }}.daws92s.shop
 cart_host: cart.backend-alb-{{ env }}.daws92s.shop
 shipping_host: shipping.backend-alb-{{ env }}.daws92s.shop
 payment_host: payment.backend-alb-{{ env }}.daws92s.shop
-domain : daws92s.shop
+domain: daws92s.shop
 mysql_root_password: RoboShop@1
 rabbitmq_user: roboshop
 rabbitmq_password: roboshop123
